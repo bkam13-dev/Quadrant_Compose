@@ -18,6 +18,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.quadrantcompose.ui.theme.QuadrantComposeTheme
 
@@ -94,7 +95,7 @@ private fun Quadrant(
     modifier: Modifier = Modifier
 ){
     Column(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxSize()
             .background(backgroundColor)
             .padding(16.dp),
@@ -112,6 +113,15 @@ private fun Quadrant(
             text = description,
             textAlign = TextAlign.Justify
         )
+    }
+}
+
+// fonction composable du preview de QuadrantCompose
+@Preview(showBackground = true)
+@Composable
+fun QuadrantComposePreview(){
+    QuadrantComposeTheme {
+        QuadrantCompose()
     }
 }
 
