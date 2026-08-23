@@ -29,9 +29,9 @@ L'écran est découpé exactement en 4 quarts (2 en haut, 2 en bas). Chaque quar
 
   Couleurs utilisées (en hexadécimal)
 - Quadrant Haut gauche (`Text composable`) : `Color(0xFFEADDFF)`
-- Quadrant Haut droit** (`Image composable`) : `Color(0xFFD0BCFF)`
-- Quadrant Bas gauche** (`Row composable`) : `Color(0xFFB69DF8)`
-- Quadrant Bas droit** (`Column composable`) : `Color(0xFFF6EDFF)`
+- Quadrant Haut droit (`Image composable`) : `Color(0xFFD0BCFF)`
+- Quadrant Bas gauche (`Row composable`) : `Color(0xFFB69DF8)`
+- Quadrant Bas droit (`Column composable`) : `Color(0xFFF6EDFF)`
 
   * Marges et Styles
     
